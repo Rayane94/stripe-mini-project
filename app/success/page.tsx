@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Success(){return <main className="container"><section className="card" style={{maxWidth:650,margin:'40px auto',textAlign:'center'}}><div className="success"><b>Paiement validé par Stripe.</b></div><h1>Merci pour votre achat</h1><p>Le webhook met à jour la commande ou le statut Premium dans la base de données.</p><Link className="button" href="/premium">Vérifier mon espace Premium</Link></section></main>}
